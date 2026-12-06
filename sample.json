@@ -1,0 +1,56 @@
+{
+  "events": [
+    {
+      "action": "hold",
+      "seat": "12A",
+      "holdId": "blue",
+      "at": "2026-01-01T10:00:00Z",
+      "expiresAt": "2026-01-01T10:05:00Z"
+    },
+    {
+      "action": "confirm",
+      "seat": "12A",
+      "holdId": "blue",
+      "at": "2026-01-01T10:05:00Z"
+    },
+    {
+      "action": "hold",
+      "seat": "12A",
+      "holdId": "gold",
+      "at": "2026-01-01T10:05:00Z",
+      "expiresAt": "2026-01-01T10:10:00Z"
+    },
+    {
+      "action": "confirm",
+      "seat": "12A",
+      "holdId": "gold",
+      "at": "2026-01-01T10:06:00Z"
+    },
+    {
+      "action": "hold",
+      "seat": "12A",
+      "holdId": "silver",
+      "at": "2026-01-01T10:08:00Z",
+      "expiresAt": "2026-01-01T10:20:00Z"
+    },
+    {
+      "action": "hold",
+      "seat": "14A",
+      "holdId": "mint",
+      "at": "2026-01-01T10:09:00Z",
+      "expiresAt": "2026-01-01T10:20:00Z"
+    },
+    {
+      "action": "release",
+      "seat": "14A",
+      "holdId": "mint",
+      "at": "2026-01-01T10:10:00Z"
+    },
+    {
+      "action": "confirm",
+      "seat": "14A",
+      "holdId": "mint",
+      "at": "2026-01-01T10:11:00Z"
+    }
+  ]
+}
